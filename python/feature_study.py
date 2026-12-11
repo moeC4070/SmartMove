@@ -1,4 +1,3 @@
-"""E1-E4 feature selection and permutation importance. Run after train.py."""
 from time import perf_counter
 import joblib
 import pandas as pd

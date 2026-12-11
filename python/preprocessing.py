@@ -1,4 +1,3 @@
-"""Pipelines and grids. Every fitted step is inside the pipeline (no leakage)."""
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.neighbors import KNeighborsClassifier

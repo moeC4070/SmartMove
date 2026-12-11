@@ -1,4 +1,3 @@
-"""Load UCI HAR. Expected folder: data/UCI HAR Dataset/"""
 from pathlib import Path
 import numpy as np
 import pandas as pd
