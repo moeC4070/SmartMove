@@ -10,7 +10,7 @@
         "clf__n_neighbors": "31",
         "scaler": "passthrough"
       },
-      "refit_s": 0.04051709175109863
+      "refit_s": 0.01648545265197754
     },
     "Regression_logistique": {
       "cv_f1_macro": 0.9338974801229151,
@@ -18,7 +18,7 @@
       "params": {
         "clf__C": "0.1"
       },
-      "refit_s": 10.188596487045288
+      "refit_s": 1.7133891582489014
     },
     "Random_Forest": {
       "cv_f1_macro": 0.9161201570203072,
@@ -28,7 +28,7 @@
         "clf__min_samples_leaf": "1",
         "clf__n_estimators": "300"
       },
-      "refit_s": 35.159279108047485
+      "refit_s": 31.040271997451782
     },
     "SVM": {
       "cv_f1_macro": 0.9316251381745196,
@@ -38,7 +38,7 @@
         "clf__gamma": "0.0001",
         "clf__kernel": "rbf"
       },
-      "refit_s": 4.5285584926605225
+      "refit_s": 1.4525344371795654
     }
   },
   "versions": {
