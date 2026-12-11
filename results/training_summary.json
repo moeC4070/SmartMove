@@ -1,0 +1,48 @@
+{
+  "best": "Regression_logistique",
+  "seed": 42,
+  "n_splits": 5,
+  "models": {
+    "KNN": {
+      "cv_f1_macro": 0.8951415035639805,
+      "cv_std": 0.03479969031597209,
+      "params": {
+        "clf__n_neighbors": "31",
+        "scaler": "passthrough"
+      },
+      "refit_s": 0.04051709175109863
+    },
+    "Regression_logistique": {
+      "cv_f1_macro": 0.9338974801229151,
+      "cv_std": 0.04270592751297484,
+      "params": {
+        "clf__C": "0.1"
+      },
+      "refit_s": 10.188596487045288
+    },
+    "Random_Forest": {
+      "cv_f1_macro": 0.9161201570203072,
+      "cv_std": 0.04524479325741352,
+      "params": {
+        "clf__max_depth": "None",
+        "clf__min_samples_leaf": "1",
+        "clf__n_estimators": "300"
+      },
+      "refit_s": 35.159279108047485
+    },
+    "SVM": {
+      "cv_f1_macro": 0.9316251381745196,
+      "cv_std": 0.045709369649259486,
+      "params": {
+        "clf__C": "100",
+        "clf__gamma": "0.0001",
+        "clf__kernel": "rbf"
+      },
+      "refit_s": 4.5285584926605225
+    }
+  },
+  "versions": {
+    "python": "3.13.1",
+    "sklearn": "1.9.1"
+  }
+}
